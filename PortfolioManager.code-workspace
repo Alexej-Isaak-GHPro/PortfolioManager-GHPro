@@ -1,0 +1,25 @@
+/*
+ * File: PortfolioManager.code-workspace
+ * Project: PortfolioManager
+ * File Created: 2026-04-21 12:33:17
+ * Author: Alexej Isaak
+ * 
+ * Last Modified: 2026-04-21 12:39:55
+ * Modified By: Alexej Isaak
+ * 
+ * Copyright 2026 - 2026 Alexej Isaak
+ */
+
+
+
+{
+	"folders": [
+		{
+			"path": "../PortfolioManager"
+		}
+	],
+	"settings": {
+		"python.terminal.activateEnvironment": true,
+		"python.defaultInterpreterPath": "D:/01_Projects/01_Python/PortfolioManager/_install/venv_PortfolioManager/Scripts/python.exe"
+		}
+}

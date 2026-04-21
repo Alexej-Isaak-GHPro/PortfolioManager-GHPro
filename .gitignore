@@ -1,0 +1,8 @@
+archive
+lab
+_log
+_exp
+__pycache__
+venv_PortfolioManager
+prod/BACKTESTING
+portfoliomanager.db
